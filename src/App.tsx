@@ -72,7 +72,7 @@ function Avatar({ initials, color = 'blue' }: { initials: string; color?: string
 
 function App() {
   const [screen, setScreen] = useState<Screen>('dashboard')
-  const [mails, setMails] = useState(initialMails)
+  const [mails, setMails] = useState<Mail[]>(initialMails)
   const [selectedId, setSelectedId] = useState(initialMails[0].id)
   const [search, setSearch] = useState('')
   const [filter, setFilter] = useState('Tous')
